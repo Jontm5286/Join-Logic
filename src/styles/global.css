@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --primary-color: #1173d4;
+    --secondary-color: #dbeafe;
+    --background-color: #f8fafc;
+    --text-primary: #1a202c;
+    --text-secondary: #4b5563;
+    --accent-color: #93c5fd;
+  }
+
+  body {
+    @apply font-sans bg-background text-text-primary;
+  }
+}
+
+@layer components {
+  .button_primary {
+    @apply bg-primary text-white py-3 px-6 rounded-md hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-opacity-50 transition duration-300 ease-in-out;
+  }
+
+  .button_secondary {
+    @apply bg-transparent border border-primary text-primary py-3 px-6 rounded-md hover:bg-primary hover:text-white focus:outline-none focus:ring-2 focus:ring-primary focus:ring-opacity-50 transition duration-300 ease-in-out;
+  }
+
+  .typography_h1 {
+    @apply text-4xl md:text-5xl font-extrabold text-white leading-tight mb-4;
+  }
+
+  .typography_h2 {
+    @apply text-3xl md:text-4xl font-bold text-text-primary leading-snug mb-6;
+  }
+
+  .typography_body {
+    @apply text-lg text-white leading-relaxed;
+  }
+
+  .section_spacing {
+    @apply py-12 md:py-16;
+  }
+
+  .section_title_wrapper {
+    @apply text-center mb-10 md:mb-12;
+  }
+}

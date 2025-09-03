@@ -1,0 +1,197 @@
+---
+// Componente Header reutilizable
+// Puedes pasar props personalizables según sea necesario
+const { title = "Join Logic SRL" } = Astro.props;
+---
+
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md md:bg-white/80">
+  <div class="container mx-auto max-w-7xl px-4">
+    <div class="flex items-center justify-between py-3 md:py-4">
+      <!-- Logo y título -->
+      <div class="flex items-center gap-3">
+        <a href="/" class="flex items-center gap-3 text-[var(--text-primary)]">
+          <div class="size-8 text-[var(--primary-color)] flex-shrink-0">
+            <svg
+              fill="none"
+              viewBox="0 0 48 48"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <path
+                clip-rule="evenodd"
+                d="M24 4H6V17.3333V30.6667H24V44H42V30.6667V17.3333H24V4Z"
+                fill="currentColor"
+                fill-rule="evenodd"></path>
+            </svg>
+          </div>
+          <h1 class="text-lg font-bold tracking-tight md:text-xl">{title}</h1>
+        </a>
+      </div>
+
+      <!-- Menú de navegación desktop -->
+      <nav class="hidden md:flex items-center gap-6">
+        <a
+          class="text-sm font-medium text-[var(--text-secondary)] hover:text-[var(--primary-color)] transition-colors px-2 py-1"
+          href="services">Services</a
+        >
+        <a
+          class="text-sm font-medium text-[var(--text-secondary)] hover:text-[var(--primary-color)] transition-colors px-2 py-1"
+          href="/projects">Case Studies</a
+        >
+        <a
+          class="text-sm font-medium text-[var(--text-secondary)] hover:text-[var(--primary-color)] transition-colors px-2 py-1"
+          href="/blog">Blog</a
+        >
+        <a
+          class="text-sm font-medium text-[var(--text-secondary)] hover:text-[var(--primary-color)] transition-colors px-2 py-1"
+          href="/about">About Us</a
+        >
+      </nav>
+
+      <!-- Botón CTA desktop -->
+      <div class="hidden md:block">
+        <a
+          class="button_primary px-4 py-2 text-sm font-bold rounded-lg inline-flex items-center whitespace-nowrap"
+          href="#contact">Request a Quote</a
+        >
+      </div>
+
+      <!-- Botón menú móvil -->
+      <button
+        class="md:hidden p-2 -mr-2"
+        id="mobile-menu-button"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <svg
+          class="h-6 w-6 text-gray-700"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
+        >
+          <path
+            d="M4 6h16M4 12h16m-7 6h7"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"></path>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Menú móvil desplegable -->
+    <div
+      id="mobile-menu"
+      class="hidden md:hidden pt-2 pb-4 border-t border-gray-200 transition-all duration-300 ease-in-out"
+      aria-labelledby="mobile-menu-button"
+    >
+      <div class="space-y-2">
+        <a
+          href="#services"
+          class="block px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-50 rounded-md hover:text-[var(--primary-color)]"
+          >Services</a
+        >
+        <a
+          href="#case-studies"
+          class="block px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-50 rounded-md hover:text-[var(--primary-color)]"
+          >Case Studies</a
+        >
+        <a
+          href="#blog"
+          class="block px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-50 rounded-md hover:text-[var(--primary-color)]"
+          >Blog</a
+        >
+        <a
+          href="#about"
+          class="block px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-50 rounded-md hover:text-[var(--primary-color)]"
+          >About Us</a
+        >
+        <a
+          href="#contact"
+          class="button_primary w-full mt-3 text-center px-4 py-2 text-sm font-bold rounded-lg inline-block"
+          >Request a Quote</a
+        >
+      </div>
+    </div>
+  </div>
+</header>
+
+<script>
+  // Menú móvil interactivo
+  document.addEventListener("DOMContentLoaded", () => {
+    const menuButton = document.getElementById("mobile-menu-button");
+    const mobileMenu = document.getElementById("mobile-menu");
+
+    if (menuButton && mobileMenu) {
+      menuButton.addEventListener("click", () => {
+        const isExpanded = menuButton.getAttribute("aria-expanded") === "true";
+        menuButton.setAttribute("aria-expanded", (!isExpanded).toString());
+        mobileMenu.classList.toggle("hidden");
+
+        // Cambiar el icono del botón
+        const menuIcon = menuButton.querySelector("svg");
+        if (menuIcon) {
+          if (isExpanded) {
+            menuIcon.innerHTML = `
+              <path d="M4 6h16M4 12h16m-7 6h7" 
+                    stroke-linecap="round" 
+                    stroke-linejoin="round" 
+                    stroke-width="2" />
+            `;
+          } else {
+            menuIcon.innerHTML = `
+              <path d="M6 18L18 6M6 6l12 12" 
+                    stroke-linecap="round" 
+                    stroke-linejoin="round" 
+                    stroke-width="2" />
+            `;
+          }
+        }
+      });
+
+      // Cerrar menú al hacer clic en un enlace
+      mobileMenu.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          mobileMenu.classList.add("hidden");
+          menuButton.setAttribute("aria-expanded", "false");
+          const menuIcon = menuButton.querySelector("svg");
+          if (menuIcon) {
+            menuIcon.innerHTML = `
+              <path d="M4 6h16M4 12h16m-7 6h7" 
+                    stroke-linecap="round" 
+                    stroke-linejoin="round" 
+                    stroke-width="2" />
+            `;
+          }
+        });
+      });
+    }
+  });
+</script>
+
+<style>
+  /* Transición suave para el menú desplegable */
+  #mobile-menu {
+    max-height: 0;
+    overflow: hidden;
+    transition:
+      max-height 0.3s ease-in-out,
+      opacity 0.2s ease-in-out;
+    opacity: 0;
+  }
+
+  #mobile-menu:not(.hidden) {
+    max-height: 500px; /* Ajusta según el contenido */
+    opacity: 1;
+  }
+
+  /* Mejoras de accesibilidad para el foco */
+  button:focus-visible,
+  a:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+    border-radius: 0.25rem;
+  }
+</style>

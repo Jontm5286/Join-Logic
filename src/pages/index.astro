@@ -1,0 +1,399 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import Header from "@/components/Header.astro";
+---
+
+<Layout>
+  <div class="relative flex size-full min-h-screen flex-col overflow-x-hidden">
+    <div class="flex h-full grow flex-col">
+      <!-- Header Component -->
+      <Header />
+      <main class="container mx-auto max-w-7xl px-4">
+        <section class="section_spacing">
+          <div
+            class="min-h-[500px] flex flex-col gap-8 items-center justify-center text-center bg-cover bg-center bg-no-repeat rounded-2xl p-8"
+            style='background-image: linear-gradient(rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0.7) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAQZ2UYKRbvStEn4RzYHlurTBnHez9pXtfgDK_wjuqabSVt6lqhQBH5aNv24twU7D8U-i7IijNilqyNy1lGSy21-rERb6xGMzpISEDujxvYbXlTi2YGmEe-R8Ah7L_z6kNZvWzgirwBbFj-vnQ2M3JJPE-7ZQXjCCyCawejC-t9sFm1WrAeZq-v_hb6OK3nuK_ypyZctCMGLjTK9SpgLd6vFUPHf24iUn-MgWcAnOfmylRF5hHyOzyrOLJMJxF0MbAEgdv0V7NWKiFL");'
+          >
+            <h1 class="typography_h1 max-w-3xl">
+              Elevate Your Brand with Join Logic SRL
+            </h1>
+            <p class="typography_body max-w-3xl">
+              We are a leading digital marketing agency specializing in SEO,
+              PPC, social media, and content marketing. Our data-driven
+              strategies deliver measurable results and help businesses thrive
+              in the digital landscape.
+            </p>
+            <a class="button_primary text-base font-bold h-12 px-8" href="#"
+              >Request a Quote</a
+            >
+          </div>
+        </section>
+        <section class="section_spacing">
+          <div class="section_title_wrapper">
+            <h2 class="typography_h2">Our Services</h2>
+            <p class="text-lg text-[var(--text-secondary)] max-w-2xl mx-auto">
+              Driving results through a holistic approach to digital marketing.
+            </p>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div
+              class="bg-white rounded-xl shadow-sm p-6 border border-gray-200 hover:shadow-lg transition-shadow duration-300"
+            >
+              <div
+                class="text-[var(--primary-color)] mb-4"
+                data-icon="MagnifyingGlass"
+                data-size="32px"
+                data-weight="regular"
+              >
+                <svg
+                  fill="currentColor"
+                  height="32px"
+                  viewBox="0 0 256 256"
+                  width="32px"
+                  xmlns="http://www.w3.org/2000/svg"
+                  ><path
+                    d="M229.66,218.34l-50.07-50.06a88.11,88.11,0,1,0-11.31,11.31l50.06,50.07a8,8,0,0,0,11.32-11.32ZM40,112a72,72,0,1,1,72,72A72.08,72.08,0,0,1,40,112Z"
+                  ></path></svg
+                >
+              </div>
+              <h3 class="text-xl font-bold mb-2">Search Engine Optimization</h3>
+              <p class="text-[var(--text-secondary)] text-sm">
+                Improve your website's visibility and organic search rankings.
+              </p>
+            </div>
+            <div
+              class="bg-white rounded-xl shadow-sm p-6 border border-gray-200 hover:shadow-lg transition-shadow duration-300"
+            >
+              <div
+                class="text-[var(--primary-color)] mb-4"
+                data-icon="CursorClick"
+                data-size="32px"
+                data-weight="regular"
+              >
+                <svg
+                  fill="currentColor"
+                  height="32px"
+                  viewBox="0 0 256 256"
+                  width="32px"
+                  xmlns="http://www.w3.org/2000/svg"
+                  ><path
+                    d="M169.64,134.33l44.77-19.46A16,16,0,0,0,213,85.07L52.92,32.8A16,16,0,0,0,32.8,52.92L85.07,213a15.83,15.83,0,0,0,14.41,11l.79,0a15.83,15.83,0,0,0,14.6-9.59h0l19.46-44.77L184,219.31a16,16,0,0,0,22.63,0l12.68-12.68a16,16,0,0,0,0-22.63Zm-69.48,73.76.06-.05Zm95.15-.09-49.66-49.67a16,16,0,0,0-26,4.94l-19.42,44.65L48,48l159.87,52.21-44.64,19.41a16,16,0,0,0-4.94,26L208,195.31ZM88,24V16a8,8,0,0,1,16,0v8a8,8,0,0,1-16,0ZM8,96a8,8,0,0,1,8-8h8a8,8,0,0,1,0,16H16A8,8,0,0,1,8,96Zm112.85-67.58l8-16a8,8,0,0,1,14.31,7.16l-8,16a8,8,0,1,1-14.31-7.16Zm-81.69,96a8,8,0,0,1-3.58,10.74l-16,8a8,8,0,0,1-7.16-14.31l16-8A8,8,0,0,1,39.16,124.42Z"
+                  ></path></svg
+                >
+              </div>
+              <h3 class="text-xl font-bold mb-2">
+                Pay-Per-Click (PPC) Advertising
+              </h3>
+              <p class="text-[var(--text-secondary)] text-sm">
+                Drive targeted traffic and maximize your ROI with effective PPC
+                campaigns.
+              </p>
+            </div>
+            <div
+              class="bg-white rounded-xl shadow-sm p-6 border border-gray-200 hover:shadow-lg transition-shadow duration-300"
+            >
+              <div
+                class="text-[var(--primary-color)] mb-4"
+                data-icon="Users"
+                data-size="32px"
+                data-weight="regular"
+              >
+                <svg
+                  fill="currentColor"
+                  height="32px"
+                  viewBox="0 0 256 256"
+                  width="32px"
+                  xmlns="http://www.w3.org/2000/svg"
+                  ><path
+                    d="M117.25,157.92a60,60,0,1,0-66.5,0A95.83,95.83,0,0,0,3.53,195.63a8,8,0,1,0,13.4,8.74,80,80,0,0,1,134.14,0,8,8,0,0,0,13.4-8.74A95.83,95.83,0,0,0,117.25,157.92ZM40,108a44,44,0,1,1,44,44A44.05,44.05,0,0,1,40,108Zm210.14,98.7a8,8,0,0,1-11.07-2.33A79.83,79.83,0,0,0,172,168a8,8,0,0,1,0-16,44,44,0,1,0-16.34-84.87,8,8,0,1,1-5.94-14.85,60,60,0,0,1,55.53,105.64,95.83,95.83,0,0,1,47.22,37.71A8,8,0,0,1,250.14,206.7Z"
+                  ></path></svg
+                >
+              </div>
+              <h3 class="text-xl font-bold mb-2">Social Media Marketing</h3>
+              <p class="text-[var(--text-secondary)] text-sm">
+                Engage your audience and build brand awareness on social
+                platforms.
+              </p>
+            </div>
+            <div
+              class="bg-white rounded-xl shadow-sm p-6 border border-gray-200 hover:shadow-lg transition-shadow duration-300"
+            >
+              <div
+                class="text-[var(--primary-color)] mb-4"
+                data-icon="Pencil"
+                data-size="32px"
+                data-weight="regular"
+              >
+                <svg
+                  fill="currentColor"
+                  height="32px"
+                  viewBox="0 0 256 256"
+                  width="32px"
+                  xmlns="http://www.w3.org/2000/svg"
+                  ><path
+                    d="M227.31,73.37,182.63,28.68a16,16,0,0,0-22.63,0L36.69,152A15.86,15.86,0,0,0,32,163.31V208a16,16,0,0,0,16,16H92.69A15.86,15.86,0,0,0,104,219.31L227.31,96a16,16,0,0,0,0-22.63ZM51.31,160,136,75.31,152.69,92,68,176.68ZM48,179.31,76.69,208H48Zm48,25.38L79.31,188,164,103.31,180.69,120Zm96-96L147.31,64l24-24L216,84.68Z"
+                  ></path></svg
+                >
+              </div>
+              <h3 class="text-xl font-bold mb-2">Content Marketing</h3>
+              <p class="text-[var(--text-secondary)] text-sm">
+                Create valuable content that attracts and converts your target
+                audience.
+              </p>
+            </div>
+          </div>
+        </section>
+        <section class="section_spacing">
+          <div class="section_title_wrapper">
+            <h2 class="typography_h2">Client Success Stories</h2>
+            <p class="text-lg text-[var(--text-secondary)] max-w-2xl mx-auto">
+              See how we've helped businesses like yours achieve their goals.
+            </p>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div
+              class="bg-white rounded-xl shadow-sm overflow-hidden border border-gray-200 hover:shadow-lg transition-shadow duration-300 flex flex-col"
+            >
+              <img
+                alt="Tech Solutions project image"
+                class="w-full h-48 object-cover"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlvgulF_jR3TXUbk0ihLD3d6cq07zG8lOtGf__Z1ZQ4dbXkuAsaDE2CUhTmTg4mXq9S_GnRwgKP-oDiZVF9QRPHo4DE_Lti1-kP5MxGlkMbLeB_-57aHPIN_Zju_fiIJq8iaoN27tg2P82M2Aa3xn3qe-vhcM9qXU7RWEaAsV7zg_reAJWEl__nLDRL4jAmI1o2YeMtyW-JvJCODuTjGYMy7Z5W8YL8JWkJ1Q-jPJKYCW7FoPh4GOOGhJydIdFFHw0eTQezhXyBwGz"
+              />
+              <div class="p-6 flex-grow">
+                <h3 class="text-xl font-bold mb-2">
+                  Boosting Online Sales for Tech Solutions
+                </h3>
+                <p class="text-[var(--text-secondary)] text-sm">
+                  Tech Solutions saw a 40% increase in online sales within six
+                  months of implementing our SEO and PPC strategies.
+                </p>
+              </div>
+            </div>
+            <div
+              class="bg-white rounded-xl shadow-sm overflow-hidden border border-gray-200 hover:shadow-lg transition-shadow duration-300 flex flex-col"
+            >
+              <img
+                alt="Retailer project image"
+                class="w-full h-48 object-cover"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDhDiZBA9gEm5PspWV7pXFGP4ucQFDbPzdBrOFpBPp54tOwKK5CTfUb-PjAITLBQwSakCsr1fccdw5UV3xTL0Dhm7SzuAHWKVCbSN7L2OeH1NCVRUqwtDoTB8_aMqFFWDETlIPcxIfj7XUB5lmFAbNQiJcxB8geUVggSt6pMMFLPrEBV5TDmTUnQLMbLCtcOfCRqJTorAkTH4NOybms5bi0pjRKfQivvsiQorKMezqDzGRZ8AseVyhFfsHej-ZVFlFU4Svg7Mkrmpsl"
+              />
+              <div class="p-6 flex-grow">
+                <h3 class="text-xl font-bold mb-2">
+                  Enhancing Brand Visibility for Retailer
+                </h3>
+                <p class="text-[var(--text-secondary)] text-sm">
+                  Retailer experienced a 60% growth in brand awareness and a 25%
+                  rise in foot traffic through our social media campaigns.
+                </p>
+              </div>
+            </div>
+            <div
+              class="bg-white rounded-xl shadow-sm overflow-hidden border border-gray-200 hover:shadow-lg transition-shadow duration-300 flex flex-col"
+            >
+              <img
+                alt="Eatery project image"
+                class="w-full h-48 object-cover"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCJtsHfBW-gGHzH48YNxE7KgIa_pANTe6JRxW7vyqQ6eN6QBkD7JgP3-YAUSbC8lV0sPE15ZuDMIzp0RlEaMKpApHzGWeQ1KchLn8m0OD7-R2g2PJmP3bsIvX91NaRYkXJqePdhQChYipDlIFNBHh0iilIM73Tr_9-YKvH1i1eJADu5w2R4MgX2qh4IEcd2h_N9rE4LctDCr_2MenQfuKrj6xpmvO-LR7BEeHXs7gyQ-f3uF8NN-TOU-oC2syMdwNpNKko23_9RU8gS"
+              />
+              <div class="p-6 flex-grow">
+                <h3 class="text-xl font-bold mb-2">
+                  Driving Customer Engagement for Eatery
+                </h3>
+                <p class="text-[var(--text-secondary)] text-sm">
+                  Eatery witnessed a 30% surge in customer engagement and a 15%
+                  boost in reservations with our content marketing efforts.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="section_spacing">
+          <div
+            class="bg-[var(--secondary-color)] text-center py-16 px-8 rounded-2xl"
+          >
+            <h2
+              class="text-3xl md:text-4xl font-bold text-[var(--text-primary)] leading-snug mb-4 max-w-2xl mx-auto"
+            >
+              Ready to Transform Your Digital Presence?
+            </h2>
+            <div
+              class="flex flex-col sm:flex-row items-center justify-center gap-4 mt-8"
+            >
+              <a class="button_primary w-full sm:w-auto" href="#"
+                >Request a Quote</a
+              >
+              <a class="button_secondary w-full sm:w-auto" href="#"
+                >Contact Us</a
+              >
+            </div>
+          </div>
+        </section>
+        <section class="section_spacing">
+          <div class="section_title_wrapper">
+            <h2 class="typography_h2">Latest Insights</h2>
+            <p class="text-lg text-[var(--text-secondary)] max-w-2xl mx-auto">
+              Stay informed with the latest news, trends, and tips from our
+              blog.
+            </p>
+          </div>
+          <div class="space-y-8">
+            <div
+              class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center bg-white p-6 rounded-xl shadow-sm border border-gray-200 hover:shadow-lg transition-shadow duration-300"
+            >
+              <div class="md:col-span-2">
+                <p
+                  class="text-sm font-semibold text-[var(--primary-color)] mb-2"
+                >
+                  Marketing Trends
+                </p>
+                <h3 class="text-xl font-bold mb-2">
+                  The Future of Digital Marketing: Emerging Trends to Watch
+                </h3>
+                <p class="text-[var(--text-secondary)] text-sm">
+                  Stay ahead of the curve with our insights on the latest
+                  digital marketing trends, including AI, voice search, and
+                  personalized experiences.
+                </p>
+              </div>
+              <img
+                alt="Blog post image"
+                class="w-full h-40 object-cover rounded-lg"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfgaulyQUcdWX_zYiqfuEx2N_hSJqi_MkH_y7a6Q03x-jVS0imXg2ncvV5aZyZyEZ3QbhrLeJNMVSdj586NxrTuze5dIlL3l59rcSOn7Ivsi3kIlh-SpioMzl-60IEEJFpJG7uTFG3X0KHUOHEHmf4yxO8AZaGrL2LHP8PaDme7ba7NB8n-FFTgZZLvkZLTYxpZNgpCbzjtV4jlPiZS6pWTiWxMM7UqgktX_QOlSzX7UHAtGLIZRRp4wBPh9jB9-KpgAKLcrrEGiPQ"
+              />
+            </div>
+            <div
+              class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center bg-white p-6 rounded-xl shadow-sm border border-gray-200 hover:shadow-lg transition-shadow duration-300"
+            >
+              <div class="md:col-span-2">
+                <p
+                  class="text-sm font-semibold text-[var(--primary-color)] mb-2"
+                >
+                  SEO Tips
+                </p>
+                <h3 class="text-xl font-bold mb-2">
+                  Mastering On-Page SEO: A Comprehensive Guide
+                </h3>
+                <p class="text-[var(--text-secondary)] text-sm">
+                  Learn the essential techniques for optimizing your website's
+                  on-page elements to improve search engine rankings and attract
+                  more organic traffic.
+                </p>
+              </div>
+              <img
+                alt="Blog post image"
+                class="w-full h-40 object-cover rounded-lg"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgeeOus6ZAqTOacb2-81B5AOMcTRUAmMgOIcsfbQuQA_EL2guklMKCcB8qO_06M657OTfSzZYQMOaJ8mHNRY-y56BZux_Mhy9I_WUxJj14Qc1AIodO6tgluJqBWJKWDzlmF2V-N0R3uUvvWfjgaNqTNcnqxH0ENhGXaiHBdC1nsBQIAnGmUXz44MkqzNfxa0kyNibE_NOtSENAIwxigrH40iF-MzrH3ZB5ZqgaDKxR3od3sp1Ku5O-dJrHHyTKky9v8vk-3oKhwEsM"
+              />
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="bg-gray-100 mt-16">
+        <div class="container mx-auto max-w-7xl px-4 py-12">
+          <div
+            class="flex flex-col md:flex-row justify-between items-center text-center md:text-left gap-8"
+          >
+            <div class="flex flex-col gap-4 items-center md:items-start">
+              <div class="flex items-center gap-3">
+                <div class="size-7 text-[var(--primary-color)]">
+                  <svg
+                    fill="none"
+                    viewBox="0 0 48 48"
+                    xmlns="http://www.w3.org/2000/svg"
+                    ><path
+                      clip-rule="evenodd"
+                      d="M24 4H6V17.3333V30.6667H24V44H42V30.6667V17.3333H24V4Z"
+                      fill="currentColor"
+                      fill-rule="evenodd"></path></svg
+                  >
+                </div>
+                <h2 class="text-lg font-bold">Digital Edge</h2>
+              </div>
+              <p class="text-sm text-[var(--text-secondary)]">
+                © 2024 Digital Edge. All rights reserved.
+              </p>
+            </div>
+            <div class="flex flex-col items-center md:items-end gap-4">
+              <div class="flex gap-6">
+                <a
+                  class="text-sm text-[var(--text-secondary)] hover:text-[var(--primary-color)]"
+                  href="#">Privacy Policy</a
+                >
+                <a
+                  class="text-sm text-[var(--text-secondary)] hover:text-[var(--primary-color)]"
+                  href="#">Terms of Service</a
+                >
+                <a
+                  class="text-sm text-[var(--text-secondary)] hover:text-[var(--primary-color)]"
+                  href="#">Contact Us</a
+                >
+              </div>
+              <div class="flex justify-center gap-4 mt-2">
+                <a
+                  class="text-[var(--text-secondary)] hover:text-[var(--primary-color)]"
+                  href="#"
+                >
+                  <svg
+                    fill="currentColor"
+                    height="24px"
+                    viewBox="0 0 256 256"
+                    width="24px"
+                    xmlns="http://www.w3.org/2000/svg"
+                    ><path
+                      d="M247.39,68.94A8,8,0,0,0,240,64H209.57A48.66,48.66,0,0,0,168.1,40a46.91,46.91,0,0,0-33.75,13.7A47.9,47.9,0,0,0,120,88v6.09C79.74,83.47,46.81,50.72,46.46,50.37a8,8,0,0,0-13.65,4.92c-4.31,47.79,9.57,79.77,22,98.18a110.93,110.93,0,0,0,21.88,24.2c-15.23,17.53-39.21,26.74-39.47,26.84a8,8,0,0,0-3.85,11.93c.75,1.12,3.75,5.05,11.08,8.72C53.51,229.7,65.48,232,80,232c70.67,0,129.72-54.42,135.75-124.44l29.91-29.9A8,8,0,0,0,247.39,68.94Zm-45,29.41a8,8,0,0,0-2.32,5.14C196,166.58,143.28,216,80,216c-10.56,0-18-1.4-23.22-3.08,11.51-6.25,27.56-17,37.88-32.48A8,8,0,0,0,92,169.08c-.47-.27-43.91-26.34-44-96,16,13,45.25,33.17,78.67,38.79A8,8,0,0,0,136,104V88a32,32,0,0,1,9.6-22.92A30.94,30.94,0,0,1,167.9,56c12.66.16,24.49,7.88,29.44,19.21A8,8,0,0,0,204.67,80h16Z"
+                    ></path></svg
+                  >
+                </a>
+                <a
+                  class="text-[var(--text-secondary)] hover:text-[var(--primary-color)]"
+                  href="#"
+                >
+                  <svg
+                    fill="currentColor"
+                    height="24px"
+                    viewBox="0 0 256 256"
+                    width="24px"
+                    xmlns="http://www.w3.org/2000/svg"
+                    ><path
+                      d="M128,24A104,104,0,1,0,232,128,104.11,104.11,0,0,0,128,24Zm8,191.63V152h24a8,8,0,0,0,0-16H136V112a16,16,0,0,1,16-16h16a8,8,0,0,0,0-16H152a32,32,0,0,0-32,32v24H96a8,8,0,0,0,0,16h24v63.63a88,88,0,1,1,16,0Z"
+                    ></path></svg
+                  >
+                </a>
+                <a
+                  class="text-[var(--text-secondary)] hover:text-[var(--primary-color)]"
+                  href="#"
+                >
+                  <svg
+                    fill="currentColor"
+                    height="24px"
+                    viewBox="0 0 256 256"
+                    width="24px"
+                    xmlns="http://www.w3.org/2000/svg"
+                    ><path
+                      d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"
+                    ></path></svg
+                  >
+                </a>
+                <a
+                  class="text-[var(--text-secondary)] hover:text-[var(--primary-color)]"
+                  href="#"
+                >
+                  <svg
+                    fill="currentColor"
+                    height="24px"
+                    viewBox="0 0 256 256"
+                    width="24px"
+                    xmlns="http://www.w3.org/2000/svg"
+                    ><path
+                      d="M216,24H40A16,16,0,0,0,24,40V216a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V40A16,16,0,0,0,216,24Zm0,192H40V40H216V216ZM96,112v64a8,8,0,0,1-16,0V112a8,8,0,0,1,16,0Zm88,28v36a8,8,0,0,1-16,0V140a20,20,0,0,0-40,0v36a8,8,0,0,1-16,0V112a8,8,0,0,1,15.79-1.78A36,36,0,0,1,184,140ZM100,84A12,12,0,1,1,88,72,12,12,0,0,1,100,84Z"
+                    ></path></svg
+                  >
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+</Layout>
